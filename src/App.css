@@ -10,7 +10,7 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  color: #333;
+  color: #fc1e1e;
   line-height: 1.6;
 }
 
@@ -40,7 +40,7 @@ body {
 .nav-logo {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #1890ff;
+  color: #00eeff;
 }
 
 .nav-menu {
